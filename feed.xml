@@ -6,8 +6,22 @@
     <atom:link href="https://harmonious-froyo-665879.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Latest articles from Bonikbarta</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:56:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:14:27 GMT</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
+    <item>
+      <title>Bangladesh receives nearly 70% of remittances from the Maldives</title>
+      <link>https://en.bonikbarta.com/bangladesh/u0RB3HsSPpNaH7Me/</link>
+      <description><![CDATA[Ambassador Dr Md Nazmul Islam highlights their contribution and the Government of Bangladesh’s continued efforts to safeguard their welfare and strengthen formal remittance channels.]]></description>
+      <pubDate>Tue, 29 Dec 2026 12:03:05 GMT</pubDate>
+      <guid isPermaLink="false">fd40bf960b1c9afca7c868ea89c5b82d</guid>
+    </item>
+    <item>
+      <title>2026: A year of sluggish business, trade</title>
+      <link>https://en.bonikbarta.com/business/l2CmO8PKmY6mWCBx/</link>
+      <description><![CDATA[Despite offering steep discounts, retailers even failed to achieve expected sales during festive and seasonal shopping such as Eid and Durga Puja.]]></description>
+      <pubDate>Tue, 29 Dec 2026 11:05:24 GMT</pubDate>
+      <guid isPermaLink="false">cceead72d9d485eba319ba8101d774ed</guid>
+    </item>
     <item>
       <title>Trump will not sign China AI chip bill but will let it become law</title>
       <link>https://en.bonikbarta.com/business/U8yxxx4VepThPjvU/</link>
@@ -3493,20 +3507,6 @@
       <description><![CDATA[Trump is due to meet Xi on Thursday in Shenzhen, the southern Chinese city hosting this week’s ​APEC summit.]]></description>
       <pubDate>Tue, 17 Nov 2026 05:55:02 GMT</pubDate>
       <guid isPermaLink="false">492973689a806964abdb49a70ba078a0</guid>
-    </item>
-    <item>
-      <title>Rocket from Boeing-Lockheed firm fails mid-flight, destroys payload of Amazon satellites</title>
-      <link>https://en.bonikbarta.com/technology/t01DLtQ6PyMSrzyM/</link>
-      <description><![CDATA[The failure is expected to lead to a lengthy technical investigation that would keep the rocket off the market for months.]]></description>
-      <pubDate>Mon, 16 Nov 2026 12:06:37 GMT</pubDate>
-      <guid isPermaLink="false">db5e8b8764901cd8ce76a6788f5c3fc6</guid>
-    </item>
-    <item>
-      <title>SpaceX Starship returns to landing pad from orbit, acing test for reusable rockets</title>
-      <link>https://en.bonikbarta.com/technology/QV3awa0pijzZOVXB/</link>
-      <description><![CDATA[With Starship, Musk wants a rocket system that can fly to space and back in a manner and tempo akin to commercial airplanes, with ​minimal refurbishment between flights.]]></description>
-      <pubDate>Sun, 15 Nov 2026 06:35:51 GMT</pubDate>
-      <guid isPermaLink="false">55f2798c31a8004d8ea8eaa2df73e7c2</guid>
     </item>
   </channel>
 </rss>

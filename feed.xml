@@ -6,8 +6,15 @@
     <atom:link href="https://harmonious-froyo-665879.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Latest articles from Bonikbarta</description>
     <language>bn</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:33:29 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:33:09 GMT</lastBuildDate>
     <generator>GitHub Actions RSS Generator</generator>
+    <item>
+      <title>Dhaka’s six major parks lack digital tree databases</title>
+      <link>https://en.bonikbarta.com/bangladesh/ChdQn4huAio4GbRX/</link>
+      <description><![CDATA[Botanical researchers believe that proper digitisation could enable Dhaka’s parks to become more environmentally sustainable and people-friendly, and play an important role in the city’s socioeconomic development, as parks in developed countries do.]]></description>
+      <pubDate>Fri, 01 Jan 2027 08:57:00 GMT</pubDate>
+      <guid isPermaLink="false">b9cf79c7c05ba6c7a4b3cfbf6d35fc88</guid>
+    </item>
     <item>
       <title>Traffic movement resumes in Gopalganj</title>
       <link>https://en.bonikbarta.com/bangladesh/cGrF9uiXwQIt6vY9/</link>
@@ -3500,13 +3507,6 @@
       <description><![CDATA[Starting the fifth day on 100 for five in their second innings, Bangladesh were bowled out for 168.]]></description>
       <pubDate>Thu, 19 Nov 2026 10:21:28 GMT</pubDate>
       <guid isPermaLink="false">b11174d9ace24961faeed2956d486f62</guid>
-    </item>
-    <item>
-      <title>Foreign banks have only token presence in Bangladesh’s economy</title>
-      <link>https://en.bonikbarta.com/business/JxxKCPJJAfYZ4QME/</link>
-      <description><![CDATA[Stakeholders say that, along with deteriorated legal enforcement and a culture of non-performing loans, prolonged judicial proceedings and bureaucratic complexities are discouraging foreign banks from operating in the country.]]></description>
-      <pubDate>Thu, 19 Nov 2026 08:50:26 GMT</pubDate>
-      <guid isPermaLink="false">1aa7f1d188865e5687e4c7db66e26d35</guid>
     </item>
   </channel>
 </rss>
